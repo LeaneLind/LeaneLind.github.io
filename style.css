@@ -957,3 +957,14 @@ section > *:not(.flower) {
     transition: none !important;
   }
 }
+
+
+/* ===== Curseur personnalisé  ===== */
+:root {
+  --cursor: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='24'%20height='24'%20viewBox='0%200%2032%2032'%3E%3Cpath%20d='M3.2%203%2027.8%2013.2%2017.6%2017.4%2014%2027Z'%20fill='%23FFF6EA'%20stroke='%23FFF6EA'%20stroke-width='5.5'%20stroke-linejoin='round'/%3E%3Cpath%20d='M3.2%203%2027.8%2013.2%2017.6%2017.4%2014%2027Z'%20fill='%232B2452'%20stroke='%232B2452'%20stroke-width='3'%20stroke-linejoin='round'/%3E%3C/svg%3E") 3 3, auto;}
+
+html { cursor: var(--cursor); }
+
+:is(a, button, summary, label, .clip, .chip, .nav__toggle),
+:is(a, button, summary, label, .clip, .chip, .nav__toggle) * { cursor: var(--cursor-link) !important; }
+ 
