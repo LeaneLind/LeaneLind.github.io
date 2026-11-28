@@ -32,6 +32,7 @@ const experiences = [
       "Ingénieur vision",
       "Caméras HF",
       "Xpression",
+      "Mapping vidéo",
       "Kahuna, Sony, Carbonite",
       "EVS XT3 et XTGO",
       "Avid et suite Adobe",
