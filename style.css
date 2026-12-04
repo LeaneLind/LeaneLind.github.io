@@ -454,7 +454,7 @@ section > *:not(.flower) {
   animation: scroll 40s linear infinite;
 }
 .ticker li::after {
-  content: "✦";
+  content: "❦";
   margin-left: 2.5rem;
   color: var(--cloud);
 }
